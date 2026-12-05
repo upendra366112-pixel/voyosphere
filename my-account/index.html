@@ -343,7 +343,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
             
             <!-- Login Form -->
             <form method="POST" id="loginForm" style="display: block; margin-bottom: 1.5rem;">
-                <input type="hidden" id="travelease_login_nonce" name="travelease_login_nonce" value="5fc5dcacc1" /><input type="hidden" name="_wp_http_referer" value="/my-account/" />                <div class="form-group" style="margin-bottom: 1rem;">
+                <input type="hidden" id="travelease_login_nonce" name="travelease_login_nonce" value="06f905d532" /><input type="hidden" name="_wp_http_referer" value="/my-account/" />                <div class="form-group" style="margin-bottom: 1rem;">
                     <label class="form-label" for="loginUser">Username or Email Address</label>
                     <input type="text" id="loginUser" name="log" class="form-control" placeholder="upendra366112@gmail.com or username" required value="upendra366112@gmail.com">
                 </div>
@@ -358,7 +358,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 
             <!-- Register Form -->
             <form method="POST" id="registerForm" style="display: none; margin-bottom: 1.5rem;">
-                <input type="hidden" id="travelease_register_nonce" name="travelease_register_nonce" value="771e3e8178" /><input type="hidden" name="_wp_http_referer" value="/my-account/" />                <div class="form-group" style="margin-bottom: 1rem;">
+                <input type="hidden" id="travelease_register_nonce" name="travelease_register_nonce" value="72dc36a213" /><input type="hidden" name="_wp_http_referer" value="/my-account/" />                <div class="form-group" style="margin-bottom: 1rem;">
                     <label class="form-label" for="regUser">Choose Username *</label>
                     <input type="text" id="regUser" name="user_login" class="form-control" placeholder="traveler_alex" required>
                 </div>
@@ -416,7 +416,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
         <button type="button" class="modal-close-btn" onclick="document.getElementById('invoiceModal').classList.remove('active')">&times;</button>
         
         <!-- Header -->
-        <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid var(--primary-navy); padding-bottom: 1.5rem; margin-bottom: 1.5rem;">
+        <div class="invoice-header-row" style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1rem; border-bottom: 2px solid var(--primary-navy); padding-bottom: 1.5rem; margin-bottom: 1.5rem;">
             <div>
                 <div style="font-size: 1.75rem; font-weight: 800; color: var(--primary-navy);">
                     Travel<span style="color: var(--accent-teal);">Ease</span>
@@ -429,7 +429,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
             </div>
             <div style="text-align: right;">
                 <div style="font-size: 1.25rem; font-weight: 800; color: var(--accent-teal);" id="invoiceCode">TE-894215</div>
-                <div style="font-size: 0.8125rem; color: var(--text-muted);">Date: Nov 14, 2026</div>
+                <div style="font-size: 0.8125rem; color: var(--text-muted);">Date: Dec 05, 2026</div>
                 <div style="font-size: 0.8125rem; color: var(--status-success); font-weight: 700;">Status: VERIFIED & CONFIRMED</div>
             </div>
         </div>
@@ -444,7 +444,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
         </div>
 
         <!-- Pricing Table -->
-        <table style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem; font-size: 0.875rem;">
+        <div class="table-responsive">
+        <table class="voyo-table" style="width: 100%; border-collapse: collapse; margin-bottom: 1.5rem; font-size: 0.875rem;">
             <thead>
                 <tr style="background: var(--bg-subtle); border-bottom: 1px solid var(--border-light); text-align: left;">
                     <th style="padding: 8px 12px;">Description</th>
@@ -466,6 +467,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                 </tr>
             </tbody>
         </table>
+        </div>
 
         <!-- Cancellation Notice in Invoice -->
         <div style="font-size: 0.75rem; color: var(--text-muted); line-height: 1.5; margin-bottom: 2rem;">
@@ -911,7 +913,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 </div>
 
                 <!-- Current Approx vs Target Drop Price -->
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.25rem;">
+                <div class="form-grid-2" style="margin-bottom: 1.25rem;">
                     <div style="background: var(--bg-subtle); padding: 0.85rem; border-radius: var(--radius-md);">
                         <div style="font-size: 0.6875rem; color: var(--text-muted); font-weight: 700; text-transform: uppercase;">Current Price:</div>
                         <div id="alertCurrentPrice" style="font-size: 1.15rem; font-weight: 800; color: var(--primary-navy);">₹15,000</div>
@@ -1214,12 +1216,12 @@ function simulatePriceDropNow() {
 			<script id="travelease-main-js-js" src="/voyosphere/wp-content/themes/travelease/assets/js/main.js?ver=1.0.0"></script>
 <script id="travelease-flights-js-js" src="/voyosphere/wp-content/themes/travelease/assets/js/flights.js?ver=1.0.0"></script>
 <script id="travelease-booking-js-js-extra">
-var travelEaseData = {"ajaxUrl":"/voyosphere/wp-admin/admin-ajax.php","restUrl":"/voyosphere/wp-json/travelease/v1/","nonce":"d2c2956fb0","isLoggedIn":"","siteUrl":"/voyosphere/","homeUrl":"/voyosphere/","toursUrl":"/voyosphere/tours/","plannerUrl":"/voyosphere/trip-planner/","destUrl":"/voyosphere/destinations/"};
+var travelEaseData = {"ajaxUrl":"/voyosphere/wp-admin/admin-ajax.php","restUrl":"/voyosphere/wp-json/travelease/v1/","nonce":"00ba1c6eba","isLoggedIn":"","siteUrl":"/voyosphere/","homeUrl":"/voyosphere/","toursUrl":"/voyosphere/tours/","plannerUrl":"/voyosphere/trip-planner/","destUrl":"/voyosphere/destinations/"};
 //# sourceURL=travelease-booking-js-js-extra
 </script>
 <script id="travelease-booking-js-js" src="/voyosphere/wp-content/themes/travelease/assets/js/booking.js?ver=1.0.0"></script>
 <script id="travelease-chatbot-js-js-extra">
-var travelEaseData = {"ajaxUrl":"/voyosphere/wp-admin/admin-ajax.php","restUrl":"/voyosphere/wp-json/travelease/v1/","nonce":"d2c2956fb0","isLoggedIn":"","siteUrl":"/voyosphere/","homeUrl":"/voyosphere/","toursUrl":"/voyosphere/tours/","plannerUrl":"/voyosphere/trip-planner/","destUrl":"/voyosphere/destinations/"};
+var travelEaseData = {"ajaxUrl":"/voyosphere/wp-admin/admin-ajax.php","restUrl":"/voyosphere/wp-json/travelease/v1/","nonce":"00ba1c6eba","isLoggedIn":"","siteUrl":"/voyosphere/","homeUrl":"/voyosphere/","toursUrl":"/voyosphere/tours/","plannerUrl":"/voyosphere/trip-planner/","destUrl":"/voyosphere/destinations/"};
 //# sourceURL=travelease-chatbot-js-js-extra
 </script>
 <script id="travelease-chatbot-js-js" src="/voyosphere/wp-content/themes/travelease/assets/js/chatbot.js?ver=1.0.0"></script>

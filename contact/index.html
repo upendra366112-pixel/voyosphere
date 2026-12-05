@@ -326,7 +326,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     </div>
 
     <!-- Contact Layout: Contact Details Box + Interactive Form -->
-    <div style="display: grid; grid-template-columns: 360px 1fr; gap: 3rem; align-items: start;">
+    <div class="contact-layout">
         <!-- Left: Details & Channels -->
         <aside>
             <div style="background: var(--primary-navy); border-radius: var(--radius-xl); color: #fff; padding: 2.5rem; box-shadow: var(--shadow-xl); margin-bottom: 2rem;">
@@ -389,7 +389,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
             
             
             <form method="POST">
-                <input type="hidden" id="contact_nonce" name="contact_nonce" value="9e315bf559" /><input type="hidden" name="_wp_http_referer" value="/contact/" />                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-bottom: 1.25rem;">
+                <input type="hidden" id="contact_nonce" name="contact_nonce" value="1eaca267d5" /><input type="hidden" name="_wp_http_referer" value="/contact/" />                <div class="form-grid-2" style="gap: 1.25rem; margin-bottom: 1.25rem;">
                     <div class="form-group">
                         <label class="form-label" for="contactName">Your Full Name *</label>
                         <input type="text" id="contactName" name="contact_name" class="form-control" placeholder="John Doe" required>
@@ -400,7 +400,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                     </div>
                 </div>
 
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-bottom: 1.25rem;">
+                <div class="form-grid-2" style="gap: 1.25rem; margin-bottom: 1.25rem;">
                     <div class="form-group">
                         <label class="form-label" for="contactPhone">Phone / Mobile (Optional)</label>
                         <input type="tel" id="contactPhone" name="contact_phone" class="form-control" placeholder="+1 (555) 000-0000">
@@ -735,7 +735,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                 </div>
 
                 <!-- Current Approx vs Target Drop Price -->
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.25rem;">
+                <div class="form-grid-2" style="margin-bottom: 1.25rem;">
                     <div style="background: var(--bg-subtle); padding: 0.85rem; border-radius: var(--radius-md);">
                         <div style="font-size: 0.6875rem; color: var(--text-muted); font-weight: 700; text-transform: uppercase;">Current Price:</div>
                         <div id="alertCurrentPrice" style="font-size: 1.15rem; font-weight: 800; color: var(--primary-navy);">₹15,000</div>
@@ -1038,12 +1038,12 @@ function simulatePriceDropNow() {
 			<script id="travelease-main-js-js" src="/voyosphere/wp-content/themes/travelease/assets/js/main.js?ver=1.0.0"></script>
 <script id="travelease-flights-js-js" src="/voyosphere/wp-content/themes/travelease/assets/js/flights.js?ver=1.0.0"></script>
 <script id="travelease-booking-js-js-extra">
-var travelEaseData = {"ajaxUrl":"/voyosphere/wp-admin/admin-ajax.php","restUrl":"/voyosphere/wp-json/travelease/v1/","nonce":"d2c2956fb0","isLoggedIn":"","siteUrl":"/voyosphere/","homeUrl":"/voyosphere/","toursUrl":"/voyosphere/tours/","plannerUrl":"/voyosphere/trip-planner/","destUrl":"/voyosphere/destinations/"};
+var travelEaseData = {"ajaxUrl":"/voyosphere/wp-admin/admin-ajax.php","restUrl":"/voyosphere/wp-json/travelease/v1/","nonce":"00ba1c6eba","isLoggedIn":"","siteUrl":"/voyosphere/","homeUrl":"/voyosphere/","toursUrl":"/voyosphere/tours/","plannerUrl":"/voyosphere/trip-planner/","destUrl":"/voyosphere/destinations/"};
 //# sourceURL=travelease-booking-js-js-extra
 </script>
 <script id="travelease-booking-js-js" src="/voyosphere/wp-content/themes/travelease/assets/js/booking.js?ver=1.0.0"></script>
 <script id="travelease-chatbot-js-js-extra">
-var travelEaseData = {"ajaxUrl":"/voyosphere/wp-admin/admin-ajax.php","restUrl":"/voyosphere/wp-json/travelease/v1/","nonce":"d2c2956fb0","isLoggedIn":"","siteUrl":"/voyosphere/","homeUrl":"/voyosphere/","toursUrl":"/voyosphere/tours/","plannerUrl":"/voyosphere/trip-planner/","destUrl":"/voyosphere/destinations/"};
+var travelEaseData = {"ajaxUrl":"/voyosphere/wp-admin/admin-ajax.php","restUrl":"/voyosphere/wp-json/travelease/v1/","nonce":"00ba1c6eba","isLoggedIn":"","siteUrl":"/voyosphere/","homeUrl":"/voyosphere/","toursUrl":"/voyosphere/tours/","plannerUrl":"/voyosphere/trip-planner/","destUrl":"/voyosphere/destinations/"};
 //# sourceURL=travelease-chatbot-js-js-extra
 </script>
 <script id="travelease-chatbot-js-js" src="/voyosphere/wp-content/themes/travelease/assets/js/chatbot.js?ver=1.0.0"></script>

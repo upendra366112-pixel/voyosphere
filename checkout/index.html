@@ -343,7 +343,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                 <h2 class="checkout-box-title">
                     <span>👤</span> Traveler Contact Information
                 </h2>
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem;">
+                <div class="form-grid-2" style="margin-bottom: 1rem;">
                     <div class="form-group">
                         <label class="form-label" for="travelerFirstName">First Name *</label>
                         <input type="text" id="travelerFirstName" name="first_name" class="form-control" value="Alex" required>
@@ -353,7 +353,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                         <input type="text" id="travelerLastName" name="last_name" class="form-control" value="Morgan" required>
                     </div>
                 </div>
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem;">
+                <div class="form-grid-2" style="margin-bottom: 1rem;">
                     <div class="form-group">
                         <label class="form-label" for="travelerEmail">Email Address (For Booking Voucher) *</label>
                         <input type="email" id="travelerEmail" name="email" class="form-control" value="alex.morgan@example.com" required>
@@ -399,7 +399,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                         <input type="text" id="cardNumberInput" class="form-control" placeholder="4532 •••• •••• 4242 (Use ending 0002 to test failure)" value="4532 8900 1204 4242" required>
                         <small style="color: var(--text-muted); font-size: 0.75rem;">Tip: Test successful card ending 4242, or failure test card ending 0002.</small>
                     </div>
-                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                    <div class="form-grid-2">
                         <div class="form-group">
                             <label class="form-label" for="cardExpiryInput">Expiration Date</label>
                             <input type="text" id="cardExpiryInput" class="form-control" placeholder="MM/YY" value="08/28" required>
@@ -489,7 +489,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                 <div style="font-size: 0.8125rem; color: var(--text-muted); margin-bottom: 0.5rem;">
                     📍 Bali, Indonesia                </div>
                 <div style="font-size: 0.75rem; color: var(--navy-surface); font-weight: 600;">
-                    Dates: Nov 17, 2026 – Nov 20, 2026 (3 Nights)
+                    Dates: Dec 08, 2026 – Dec 11, 2026 (3 Nights)
                 </div>
             </div>
 
@@ -911,7 +911,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                 </div>
 
                 <!-- Current Approx vs Target Drop Price -->
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.25rem;">
+                <div class="form-grid-2" style="margin-bottom: 1.25rem;">
                     <div style="background: var(--bg-subtle); padding: 0.85rem; border-radius: var(--radius-md);">
                         <div style="font-size: 0.6875rem; color: var(--text-muted); font-weight: 700; text-transform: uppercase;">Current Price:</div>
                         <div id="alertCurrentPrice" style="font-size: 1.15rem; font-weight: 800; color: var(--primary-navy);">₹15,000</div>
@@ -1214,12 +1214,12 @@ function simulatePriceDropNow() {
 			<script id="travelease-main-js-js" src="/voyosphere/wp-content/themes/travelease/assets/js/main.js?ver=1.0.0"></script>
 <script id="travelease-flights-js-js" src="/voyosphere/wp-content/themes/travelease/assets/js/flights.js?ver=1.0.0"></script>
 <script id="travelease-booking-js-js-extra">
-var travelEaseData = {"ajaxUrl":"/voyosphere/wp-admin/admin-ajax.php","restUrl":"/voyosphere/wp-json/travelease/v1/","nonce":"d2c2956fb0","isLoggedIn":"","siteUrl":"/voyosphere/","homeUrl":"/voyosphere/","toursUrl":"/voyosphere/tours/","plannerUrl":"/voyosphere/trip-planner/","destUrl":"/voyosphere/destinations/"};
+var travelEaseData = {"ajaxUrl":"/voyosphere/wp-admin/admin-ajax.php","restUrl":"/voyosphere/wp-json/travelease/v1/","nonce":"00ba1c6eba","isLoggedIn":"","siteUrl":"/voyosphere/","homeUrl":"/voyosphere/","toursUrl":"/voyosphere/tours/","plannerUrl":"/voyosphere/trip-planner/","destUrl":"/voyosphere/destinations/"};
 //# sourceURL=travelease-booking-js-js-extra
 </script>
 <script id="travelease-booking-js-js" src="/voyosphere/wp-content/themes/travelease/assets/js/booking.js?ver=1.0.0"></script>
 <script id="travelease-chatbot-js-js-extra">
-var travelEaseData = {"ajaxUrl":"/voyosphere/wp-admin/admin-ajax.php","restUrl":"/voyosphere/wp-json/travelease/v1/","nonce":"d2c2956fb0","isLoggedIn":"","siteUrl":"/voyosphere/","homeUrl":"/voyosphere/","toursUrl":"/voyosphere/tours/","plannerUrl":"/voyosphere/trip-planner/","destUrl":"/voyosphere/destinations/"};
+var travelEaseData = {"ajaxUrl":"/voyosphere/wp-admin/admin-ajax.php","restUrl":"/voyosphere/wp-json/travelease/v1/","nonce":"00ba1c6eba","isLoggedIn":"","siteUrl":"/voyosphere/","homeUrl":"/voyosphere/","toursUrl":"/voyosphere/tours/","plannerUrl":"/voyosphere/trip-planner/","destUrl":"/voyosphere/destinations/"};
 //# sourceURL=travelease-chatbot-js-js-extra
 </script>
 <script id="travelease-chatbot-js-js" src="/voyosphere/wp-content/themes/travelease/assets/js/chatbot.js?ver=1.0.0"></script>

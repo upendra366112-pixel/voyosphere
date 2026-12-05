@@ -349,9 +349,9 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     </div>
 
     <!-- Content & Itinerary Layout -->
-    <div style="display: grid; grid-template-columns: 1fr 360px; gap: 2.5rem; align-items: start;">
+    <div class="detail-sidebar-layout">
         <div>
-                            <div style="border-radius: var(--radius-xl); overflow: hidden; height: 420px; margin-bottom: 2rem; box-shadow: var(--shadow-md);">
+                            <div class="detail-hero-media detail-hero-media-sm" style="border-radius: var(--radius-xl); overflow: hidden; margin-bottom: 2rem; box-shadow: var(--shadow-md);">
                     <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=1200&q=80" alt="Tour" style="width: 100%; height: 100%; object-fit: cover;">
                 </div>
             
@@ -385,7 +385,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
             </div>
 
             <!-- Inclusions & Exclusions -->
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+            <div class="form-grid-2" style="gap: 1.5rem;">
                 <div style="background: #fff; border: 1px solid var(--border-light); border-radius: var(--radius-lg); padding: 1.75rem;">
                     <h4 style="color: var(--status-success); font-weight: 800; margin-bottom: 0.75rem;">✓ Inclusions</h4>
                     <ul style="font-size: 0.875rem; color: var(--navy-surface); line-height: 1.7;">
@@ -409,7 +409,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
         </div>
 
         <!-- Right: Tour Booking Widget -->
-        <aside style="background: #fff; border: 1px solid var(--border-light); border-radius: var(--radius-xl); padding: 2rem; box-shadow: var(--shadow-md); position: sticky; top: 96px;">
+        <aside class="detail-sticky-aside" style="background: #fff; border: 1px solid var(--border-light); border-radius: var(--radius-xl); padding: 2rem; box-shadow: var(--shadow-md);">
             <div style="font-size: 1.25rem; font-weight: 800; color: var(--primary-navy); margin-bottom: 0.25rem;">
                 Reserve Tour Package
             </div>
@@ -427,9 +427,9 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                 <div class="form-group" style="margin-bottom: 1rem;">
                     <label class="form-label" for="departureDate">Select Departure Date</label>
                     <select id="departureDate" name="depart" class="form-control">
-                        <option>Nov 24, 2026 (Guaranteed)</option>
-                        <option>Dec 08, 2026 (Guaranteed)</option>
-                        <option>Dec 24, 2026 (Guaranteed)</option>
+                        <option>Dec 15, 2026 (Guaranteed)</option>
+                        <option>Dec 29, 2026 (Guaranteed)</option>
+                        <option>Jan 14, 2027 (Guaranteed)</option>
                     </select>
                 </div>
 
@@ -764,7 +764,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                 </div>
 
                 <!-- Current Approx vs Target Drop Price -->
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.25rem;">
+                <div class="form-grid-2" style="margin-bottom: 1.25rem;">
                     <div style="background: var(--bg-subtle); padding: 0.85rem; border-radius: var(--radius-md);">
                         <div style="font-size: 0.6875rem; color: var(--text-muted); font-weight: 700; text-transform: uppercase;">Current Price:</div>
                         <div id="alertCurrentPrice" style="font-size: 1.15rem; font-weight: 800; color: var(--primary-navy);">₹15,000</div>
@@ -1067,12 +1067,12 @@ function simulatePriceDropNow() {
 			<script id="travelease-main-js-js" src="/voyosphere/wp-content/themes/travelease/assets/js/main.js?ver=1.0.0"></script>
 <script id="travelease-flights-js-js" src="/voyosphere/wp-content/themes/travelease/assets/js/flights.js?ver=1.0.0"></script>
 <script id="travelease-booking-js-js-extra">
-var travelEaseData = {"ajaxUrl":"/voyosphere/wp-admin/admin-ajax.php","restUrl":"/voyosphere/wp-json/travelease/v1/","nonce":"d2c2956fb0","isLoggedIn":"","siteUrl":"/voyosphere/","homeUrl":"/voyosphere/","toursUrl":"/voyosphere/tours/","plannerUrl":"/voyosphere/trip-planner/","destUrl":"/voyosphere/destinations/"};
+var travelEaseData = {"ajaxUrl":"/voyosphere/wp-admin/admin-ajax.php","restUrl":"/voyosphere/wp-json/travelease/v1/","nonce":"00ba1c6eba","isLoggedIn":"","siteUrl":"/voyosphere/","homeUrl":"/voyosphere/","toursUrl":"/voyosphere/tours/","plannerUrl":"/voyosphere/trip-planner/","destUrl":"/voyosphere/destinations/"};
 //# sourceURL=travelease-booking-js-js-extra
 </script>
 <script id="travelease-booking-js-js" src="/voyosphere/wp-content/themes/travelease/assets/js/booking.js?ver=1.0.0"></script>
 <script id="travelease-chatbot-js-js-extra">
-var travelEaseData = {"ajaxUrl":"/voyosphere/wp-admin/admin-ajax.php","restUrl":"/voyosphere/wp-json/travelease/v1/","nonce":"d2c2956fb0","isLoggedIn":"","siteUrl":"/voyosphere/","homeUrl":"/voyosphere/","toursUrl":"/voyosphere/tours/","plannerUrl":"/voyosphere/trip-planner/","destUrl":"/voyosphere/destinations/"};
+var travelEaseData = {"ajaxUrl":"/voyosphere/wp-admin/admin-ajax.php","restUrl":"/voyosphere/wp-json/travelease/v1/","nonce":"00ba1c6eba","isLoggedIn":"","siteUrl":"/voyosphere/","homeUrl":"/voyosphere/","toursUrl":"/voyosphere/tours/","plannerUrl":"/voyosphere/trip-planner/","destUrl":"/voyosphere/destinations/"};
 //# sourceURL=travelease-chatbot-js-js-extra
 </script>
 <script id="travelease-chatbot-js-js" src="/voyosphere/wp-content/themes/travelease/assets/js/chatbot.js?ver=1.0.0"></script>

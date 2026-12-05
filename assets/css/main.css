@@ -1775,22 +1775,229 @@ button, input, select, textarea {
   }
 }
 
+/* Responsive Semantic Page Layout Grids */
+.destinations-grid-4 {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.destinations-grid-3,
+.tours-grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.ai-promo-banner {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.search-grid-hotels {
+  grid-template-columns: 2fr 1.2fr 1.2fr 1.2fr auto;
+}
+
+.search-grid-flights-page {
+  grid-template-columns: 1.5fr 1.5fr 1fr 1fr 1fr auto;
+}
+
+.hotels-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 2.25rem;
+  align-items: start;
+}
+
+.hotel-card-horizontal {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+}
+
+.hotel-card-horizontal .hotel-card-media {
+  height: 100%;
+  min-height: 240px;
+}
+
+.planner-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr;
+  gap: 2.5rem;
+  align-items: flex-start;
+}
+
+.planner-sidebar-card {
+  position: sticky;
+  top: 100px;
+}
+
+.planner-style-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+}
+
+.planner-breakdown-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.planner-day-periods {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.stats-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  text-align: center;
+}
+
+.pillars-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-bottom: 5rem;
+}
+
+.legal-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.detail-sidebar-layout {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.dest-detail-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 3.5rem;
+  align-items: start;
+}
+
+.detail-sticky-aside {
+  position: sticky;
+  top: 96px;
+}
+
+.detail-hero-media {
+  height: 480px;
+}
+
+.detail-hero-media-sm {
+  height: 420px;
+}
+
+/* Responsive Tables */
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-radius: var(--radius-md);
+}
+
+.voyo-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
 /* Mobile & Tablet Responsiveness */
+@media (max-width: 1120px) {
+  .nav-menu {
+    display: none;
+    position: fixed;
+    top: 76px;
+    left: 0;
+    right: 0;
+    background: #fff;
+    padding: 1.25rem 1.5rem 1.75rem;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.35rem;
+    max-height: calc(100vh - 76px);
+    overflow-y: auto;
+    box-shadow: var(--shadow-xl);
+    border-bottom: 1px solid var(--border-light);
+    z-index: 999;
+  }
+  .nav-menu.mobile-open {
+    display: flex;
+  }
+  .nav-link {
+    padding: 0.65rem 0.5rem;
+    border-bottom: 1px solid var(--bg-subtle);
+  }
+  .mobile-menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
 @media (max-width: 1024px) {
-  .destinations-grid {
+  .destinations-grid,
+  .destinations-grid-4,
+  .destinations-grid-3 {
     grid-template-columns: repeat(2, 1fr);
   }
-  .hotels-grid, .tours-grid {
+  .hotels-grid,
+  .tours-grid,
+  .tours-grid-3 {
     grid-template-columns: repeat(2, 1fr);
   }
-  .features-grid {
+  .features-grid,
+  .pillars-grid-3,
+  .stats-grid-4 {
     grid-template-columns: repeat(2, 1fr);
   }
-  .search-grid, .search-grid-flights {
+  .search-grid,
+  .search-grid-flights,
+  .search-grid-hotels,
+  .search-grid-flights-page {
     grid-template-columns: repeat(2, 1fr);
   }
-  .flights-layout, .checkout-layout, .account-layout {
+  .flights-layout,
+  .hotels-layout,
+  .checkout-layout,
+  .account-layout,
+  .planner-layout,
+  .contact-layout,
+  .legal-layout,
+  .detail-sidebar-layout,
+  .dest-detail-layout,
+  .ai-promo-banner {
     grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+  .planner-sidebar-card,
+  .detail-sticky-aside,
+  .order-summary-card {
+    position: static !important;
+  }
+  .hotel-card-horizontal {
+    grid-template-columns: 260px 1fr;
   }
   .footer-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -1799,33 +2006,142 @@ button, input, select, textarea {
 }
 
 @media (max-width: 768px) {
-  .hero-title {
-    font-size: 2.25rem;
+  .top-bar {
+    font-size: 0.75rem;
+    padding: 0.45rem 0;
+  }
+  .top-bar-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.4rem;
+  }
+  .top-bar-left {
+    display: none;
+  }
+  .top-bar-right {
+    justify-content: space-between;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+  }
+  .top-bar-right .currency-select {
+    max-width: 175px;
+    padding: 4px 10px;
+    font-size: 0.75rem;
+  }
+  .header-inner {
+    height: 68px;
   }
   .nav-menu {
+    top: 68px;
+    max-height: calc(100vh - 68px);
+  }
+  .site-logo {
+    font-size: 1.3rem;
+  }
+  .header-actions {
+    gap: 0.5rem;
+  }
+  .header-actions .btn-sm {
+    padding: 0.35rem 0.65rem;
+    font-size: 0.75rem;
+  }
+  .hero-section {
+    padding: 3rem 0 3.5rem;
+    min-height: auto;
+  }
+  .hero-title {
+    font-size: 2rem;
+    line-height: 1.15;
+  }
+  .hero-subtitle {
+    font-size: 0.975rem;
+  }
+  .hero-buttons {
+    flex-wrap: wrap;
+  }
+  .hero-slide-nav {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+  }
+  .search-widget {
+    padding: 1rem;
+  }
+  .search-tabs {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 0.6rem;
+  }
+  .search-tabs::-webkit-scrollbar {
     display: none;
-    position: fixed;
-    top: 76px;
-    left: 0;
-    right: 0;
-    background: #fff;
-    padding: 1.5rem;
+  }
+  .search-tab-btn {
+    white-space: nowrap;
+    flex-shrink: 0;
+    padding: 0.5rem 0.9rem;
+    font-size: 0.85rem;
+  }
+  .section {
+    padding: 3.5rem 0;
+  }
+  .section-header {
     flex-direction: column;
     align-items: flex-start;
-    box-shadow: var(--shadow-xl);
-    border-bottom: 1px solid var(--border-light);
+    gap: 1rem;
   }
-  .nav-menu.mobile-open {
-    display: flex;
-  }
-  .mobile-menu-toggle {
-    display: block;
-  }
-  .hotels-grid, .tours-grid, .destinations-grid, .testimonials-grid {
+  .hotels-grid,
+  .tours-grid,
+  .tours-grid-3,
+  .destinations-grid,
+  .destinations-grid-4,
+  .destinations-grid-3,
+  .testimonials-grid,
+  .features-grid,
+  .pillars-grid-3 {
     grid-template-columns: 1fr;
   }
-  .search-grid, .search-grid-flights {
+  .search-grid,
+  .search-grid-flights,
+  .search-grid-hotels,
+  .search-grid-flights-page,
+  .planner-day-periods,
+  .form-grid-2,
+  .planner-breakdown-grid {
     grid-template-columns: 1fr;
+  }
+  .hotel-card-horizontal {
+    grid-template-columns: 1fr;
+  }
+  .hotel-card-horizontal .hotel-card-media {
+    height: 210px;
+    min-height: 210px;
+  }
+  .detail-hero-media {
+    height: 280px;
+    margin-bottom: 2rem !important;
+  }
+  .detail-hero-media-sm {
+    height: 240px;
+  }
+  .detail-hero-caption {
+    padding: 1.25rem !important;
+  }
+  .dest-article-card,
+  .legal-article-card,
+  .ai-promo-banner {
+    padding: 1.5rem 1.25rem !important;
+  }
+  .booking-item-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .booking-item-card > div:last-child {
+    align-items: flex-start !important;
+    width: 100%;
+    flex-direction: row !important;
+    flex-wrap: wrap;
   }
   .promo-inner {
     flex-direction: column;
@@ -1842,6 +2158,11 @@ button, input, select, textarea {
     gap: 1rem;
     text-align: center;
   }
+  .footer-legal-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
   .flight-card {
     grid-template-columns: 1fr;
     text-align: center;
@@ -1852,6 +2173,37 @@ button, input, select, textarea {
     padding-left: 0;
     padding-top: 1rem;
     align-items: center;
+  }
+  .modal-container {
+    padding: 1.5rem 1.25rem !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  .payment-methods-grid {
+    grid-template-columns: 1fr;
+  }
+  .stats-grid-4 {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+  }
+  .flight-type-select {
+    flex-wrap: wrap;
+    gap: 0.75rem 1rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .planner-style-grid {
+    grid-template-columns: 1fr;
+  }
+  .header-actions .btn-sm {
+    padding: 0.3rem 0.55rem;
+    font-size: 0.72rem;
   }
 }
 

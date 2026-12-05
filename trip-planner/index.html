@@ -380,10 +380,10 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
         </div>
 
         <!-- Interactive Planner Interface -->
-        <div style="display: grid; grid-template-columns: 1fr 1.35fr; gap: 2.5rem; align-items: flex-start;">
+        <div class="planner-layout">
             
             <!-- Left Column: Input Form Box -->
-            <div style="background: #fff; border-radius: var(--radius-xl); padding: 2rem; border: 1px solid var(--border-light); box-shadow: var(--shadow-md); position: sticky; top: 100px;">
+            <div class="planner-sidebar-card" style="background: #fff; border-radius: var(--radius-xl); padding: 2rem; border: 1px solid var(--border-light); box-shadow: var(--shadow-md);">
                 <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.5rem; border-bottom: 1px solid var(--border-light); padding-bottom: 1rem;">
                     <span style="font-size: 1.5rem;">⚙️</span>
                     <h2 style="font-size: 1.35rem; font-weight: 800; color: var(--primary-navy); margin: 0;">Customize Your Trip</h2>
@@ -418,7 +418,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                     </div>
 
                     <!-- Days & Travelers Grid -->
-                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.25rem;">
+                    <div class="form-grid-2" style="margin-bottom: 1.25rem;">
                         <div>
                             <label for="tripDaysSelect" style="display: block; font-weight: 700; font-size: 0.875rem; color: var(--primary-navy); margin-bottom: 0.5rem;">
                                 2. Duration (Days):
@@ -452,7 +452,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                         <label style="display: block; font-weight: 700; font-size: 0.875rem; color: var(--primary-navy); margin-bottom: 0.5rem;">
                             4. Travel Style & Comfort:
                         </label>
-                        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem;">
+                        <div class="planner-style-grid">
                             <label class="style-card-label" style="cursor: pointer; border: 2px solid var(--border-light); border-radius: var(--radius-md); padding: 0.75rem 0.5rem; text-align: center; transition: all 0.2s;" id="labelStyleBudget">
                                 <input type="radio" name="travel_style" value="budget" style="display:none;" onchange="updateStyleSelection()">
                                 <div style="font-size: 1.25rem;">🎒</div>
@@ -529,7 +529,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                         <span>📊</span> Complete Cost Breakdown (Zero Hidden Charges):
                     </h3>
 
-                    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-bottom: 1.5rem;">
+                    <div class="planner-breakdown-grid" style="margin-bottom: 1.5rem;">
                         <div style="background: var(--bg-subtle); padding: 1rem; border-radius: var(--radius-md); display: flex; justify-content: space-between; align-items: center;">
                             <div>
                                 <div style="font-size: 0.8125rem; font-weight: 700; color: var(--primary-navy);">✈️ Flights / Transport</div>
@@ -1261,7 +1261,7 @@ function calculateAndGeneratePlan() {
                 <span style="font-size: 0.75rem; color: var(--text-muted); font-weight: 600;">Dedicated Sightseeing</span>
             </div>
 
-            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1rem;">
+            <div class="planner-day-periods" style="margin-bottom: 1rem;">
                 <div style="background: #fff; padding: 0.85rem; border-radius: var(--radius-md); border-left: 3px solid #38bdf8;">
                     <div style="font-size: 0.6875rem; font-weight: 800; text-transform: uppercase; color: #0284c7; margin-bottom: 0.25rem;">🌅 Morning</div>
                     <div style="font-size: 0.8125rem; color: var(--navy-surface); line-height: 1.4;">${plan.morning}</div>
@@ -2103,7 +2103,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 </div>
 
                 <!-- Current Approx vs Target Drop Price -->
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.25rem;">
+                <div class="form-grid-2" style="margin-bottom: 1.25rem;">
                     <div style="background: var(--bg-subtle); padding: 0.85rem; border-radius: var(--radius-md);">
                         <div style="font-size: 0.6875rem; color: var(--text-muted); font-weight: 700; text-transform: uppercase;">Current Price:</div>
                         <div id="alertCurrentPrice" style="font-size: 1.15rem; font-weight: 800; color: var(--primary-navy);">₹15,000</div>
@@ -2406,12 +2406,12 @@ function simulatePriceDropNow() {
 			<script id="travelease-main-js-js" src="/voyosphere/wp-content/themes/travelease/assets/js/main.js?ver=1.0.0"></script>
 <script id="travelease-flights-js-js" src="/voyosphere/wp-content/themes/travelease/assets/js/flights.js?ver=1.0.0"></script>
 <script id="travelease-booking-js-js-extra">
-var travelEaseData = {"ajaxUrl":"/voyosphere/wp-admin/admin-ajax.php","restUrl":"/voyosphere/wp-json/travelease/v1/","nonce":"d2c2956fb0","isLoggedIn":"","siteUrl":"/voyosphere/","homeUrl":"/voyosphere/","toursUrl":"/voyosphere/tours/","plannerUrl":"/voyosphere/trip-planner/","destUrl":"/voyosphere/destinations/"};
+var travelEaseData = {"ajaxUrl":"/voyosphere/wp-admin/admin-ajax.php","restUrl":"/voyosphere/wp-json/travelease/v1/","nonce":"00ba1c6eba","isLoggedIn":"","siteUrl":"/voyosphere/","homeUrl":"/voyosphere/","toursUrl":"/voyosphere/tours/","plannerUrl":"/voyosphere/trip-planner/","destUrl":"/voyosphere/destinations/"};
 //# sourceURL=travelease-booking-js-js-extra
 </script>
 <script id="travelease-booking-js-js" src="/voyosphere/wp-content/themes/travelease/assets/js/booking.js?ver=1.0.0"></script>
 <script id="travelease-chatbot-js-js-extra">
-var travelEaseData = {"ajaxUrl":"/voyosphere/wp-admin/admin-ajax.php","restUrl":"/voyosphere/wp-json/travelease/v1/","nonce":"d2c2956fb0","isLoggedIn":"","siteUrl":"/voyosphere/","homeUrl":"/voyosphere/","toursUrl":"/voyosphere/tours/","plannerUrl":"/voyosphere/trip-planner/","destUrl":"/voyosphere/destinations/"};
+var travelEaseData = {"ajaxUrl":"/voyosphere/wp-admin/admin-ajax.php","restUrl":"/voyosphere/wp-json/travelease/v1/","nonce":"00ba1c6eba","isLoggedIn":"","siteUrl":"/voyosphere/","homeUrl":"/voyosphere/","toursUrl":"/voyosphere/tours/","plannerUrl":"/voyosphere/trip-planner/","destUrl":"/voyosphere/destinations/"};
 //# sourceURL=travelease-chatbot-js-js-extra
 </script>
 <script id="travelease-chatbot-js-js" src="/voyosphere/wp-content/themes/travelease/assets/js/chatbot.js?ver=1.0.0"></script>

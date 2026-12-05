@@ -335,7 +335,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
         </div>
 
         <!-- Filter Form Bar -->
-        <form method="GET" class="search-grid" style="grid-template-columns: 2fr 1.2fr 1.2fr 1.2fr auto;">
+        <form method="GET" class="search-grid search-grid-hotels">
             <div class="form-group">
                 <label class="form-label" for="searchDestBar">Destination</label>
                 <input type="text" id="searchDestBar" name="destination" class="form-control" placeholder="Where do you want to stay?" value="">
@@ -365,7 +365,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     </div>
 
     <!-- Content Layout: Filter Sidebar + Hotel Cards -->
-    <div style="display: grid; grid-template-columns: 280px 1fr; gap: 2.25rem; align-items: start;">
+    <div class="hotels-layout">
         <!-- Left Filter Sidebar -->
         <aside class="filter-sidebar">
             <h3 style="font-size: 1.125rem; font-weight: 800; color: var(--primary-navy); margin-bottom: 1.25rem; display: flex; justify-content: space-between; align-items: center;">
@@ -422,8 +422,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
         <!-- Right Hotels Grid -->
         <main>
                             <div style="display: flex; flex-direction: column; gap: 1.75rem;">
-                                            <div class="hotel-card" style="display: grid; grid-template-columns: 320px 1fr; border-radius: var(--radius-xl);">
-                            <div class="hotel-card-media" style="height: 100%;">
+                                            <div class="hotel-card hotel-card-horizontal" style="border-radius: var(--radius-xl);">
+                            <div class="hotel-card-media">
                                 <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&#038;fit=crop&#038;w=800&#038;q=80" alt="The Grand Azure Ocean Resort" loading="lazy" style="height: 100%; object-fit: cover;">
                                 <span class="hotel-badge-tag">Top Luxury Choice</span>
                                 <div class="hotel-rating-badge">
@@ -484,8 +484,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                                 </div>
                             </div>
                         </div>
-                                            <div class="hotel-card" style="display: grid; grid-template-columns: 320px 1fr; border-radius: var(--radius-xl);">
-                            <div class="hotel-card-media" style="height: 100%;">
+                                            <div class="hotel-card hotel-card-horizontal" style="border-radius: var(--radius-xl);">
+                            <div class="hotel-card-media">
                                 <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&#038;fit=crop&#038;w=800&#038;q=80" alt="Alpine Horizon Chalet &amp; Spa" loading="lazy" style="height: 100%; object-fit: cover;">
                                 <span class="hotel-badge-tag">Ski-In / Ski-Out</span>
                                 <div class="hotel-rating-badge">
@@ -543,8 +543,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                                 </div>
                             </div>
                         </div>
-                                            <div class="hotel-card" style="display: grid; grid-template-columns: 320px 1fr; border-radius: var(--radius-xl);">
-                            <div class="hotel-card-media" style="height: 100%;">
+                                            <div class="hotel-card hotel-card-horizontal" style="border-radius: var(--radius-xl);">
+                            <div class="hotel-card-media">
                                 <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&#038;fit=crop&#038;w=800&#038;q=80" alt="Hôtel de la Seine Prestige" loading="lazy" style="height: 100%; object-fit: cover;">
                                 <span class="hotel-badge-tag">Historical City Center</span>
                                 <div class="hotel-rating-badge">
@@ -602,8 +602,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                                 </div>
                             </div>
                         </div>
-                                            <div class="hotel-card" style="display: grid; grid-template-columns: 320px 1fr; border-radius: var(--radius-xl);">
-                            <div class="hotel-card-media" style="height: 100%;">
+                                            <div class="hotel-card hotel-card-horizontal" style="border-radius: var(--radius-xl);">
+                            <div class="hotel-card-media">
                                 <img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&#038;fit=crop&#038;w=800&#038;q=80" alt="Kyoto Gion Heritage Ryokan" loading="lazy" style="height: 100%; object-fit: cover;">
                                 <span class="hotel-badge-tag">Authentic Onsen</span>
                                 <div class="hotel-rating-badge">
@@ -661,8 +661,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                                 </div>
                             </div>
                         </div>
-                                            <div class="hotel-card" style="display: grid; grid-template-columns: 320px 1fr; border-radius: var(--radius-xl);">
-                            <div class="hotel-card-media" style="height: 100%;">
+                                            <div class="hotel-card hotel-card-horizontal" style="border-radius: var(--radius-xl);">
+                            <div class="hotel-card-media">
                                 <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&#038;fit=crop&#038;w=800&#038;q=80" alt="The Coral Atoll Sanctuary" loading="lazy" style="height: 100%; object-fit: cover;">
                                 <span class="hotel-badge-tag">Private Lagoon</span>
                                 <div class="hotel-rating-badge">
@@ -720,8 +720,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                                 </div>
                             </div>
                         </div>
-                                            <div class="hotel-card" style="display: grid; grid-template-columns: 320px 1fr; border-radius: var(--radius-xl);">
-                            <div class="hotel-card-media" style="height: 100%;">
+                                            <div class="hotel-card hotel-card-horizontal" style="border-radius: var(--radius-xl);">
+                            <div class="hotel-card-media">
                                 <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&#038;fit=crop&#038;w=800&#038;q=80" alt="Amalfi Cliffside Palazzo Hotel" loading="lazy" style="height: 100%; object-fit: cover;">
                                 <span class="hotel-badge-tag">Panoramic Terrace</span>
                                 <div class="hotel-rating-badge">
@@ -1089,7 +1089,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                 </div>
 
                 <!-- Current Approx vs Target Drop Price -->
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.25rem;">
+                <div class="form-grid-2" style="margin-bottom: 1.25rem;">
                     <div style="background: var(--bg-subtle); padding: 0.85rem; border-radius: var(--radius-md);">
                         <div style="font-size: 0.6875rem; color: var(--text-muted); font-weight: 700; text-transform: uppercase;">Current Price:</div>
                         <div id="alertCurrentPrice" style="font-size: 1.15rem; font-weight: 800; color: var(--primary-navy);">₹15,000</div>
@@ -1392,12 +1392,12 @@ function simulatePriceDropNow() {
 			<script id="travelease-main-js-js" src="/voyosphere/wp-content/themes/travelease/assets/js/main.js?ver=1.0.0"></script>
 <script id="travelease-flights-js-js" src="/voyosphere/wp-content/themes/travelease/assets/js/flights.js?ver=1.0.0"></script>
 <script id="travelease-booking-js-js-extra">
-var travelEaseData = {"ajaxUrl":"/voyosphere/wp-admin/admin-ajax.php","restUrl":"/voyosphere/wp-json/travelease/v1/","nonce":"d2c2956fb0","isLoggedIn":"","siteUrl":"/voyosphere/","homeUrl":"/voyosphere/","toursUrl":"/voyosphere/tours/","plannerUrl":"/voyosphere/trip-planner/","destUrl":"/voyosphere/destinations/"};
+var travelEaseData = {"ajaxUrl":"/voyosphere/wp-admin/admin-ajax.php","restUrl":"/voyosphere/wp-json/travelease/v1/","nonce":"00ba1c6eba","isLoggedIn":"","siteUrl":"/voyosphere/","homeUrl":"/voyosphere/","toursUrl":"/voyosphere/tours/","plannerUrl":"/voyosphere/trip-planner/","destUrl":"/voyosphere/destinations/"};
 //# sourceURL=travelease-booking-js-js-extra
 </script>
 <script id="travelease-booking-js-js" src="/voyosphere/wp-content/themes/travelease/assets/js/booking.js?ver=1.0.0"></script>
 <script id="travelease-chatbot-js-js-extra">
-var travelEaseData = {"ajaxUrl":"/voyosphere/wp-admin/admin-ajax.php","restUrl":"/voyosphere/wp-json/travelease/v1/","nonce":"d2c2956fb0","isLoggedIn":"","siteUrl":"/voyosphere/","homeUrl":"/voyosphere/","toursUrl":"/voyosphere/tours/","plannerUrl":"/voyosphere/trip-planner/","destUrl":"/voyosphere/destinations/"};
+var travelEaseData = {"ajaxUrl":"/voyosphere/wp-admin/admin-ajax.php","restUrl":"/voyosphere/wp-json/travelease/v1/","nonce":"00ba1c6eba","isLoggedIn":"","siteUrl":"/voyosphere/","homeUrl":"/voyosphere/","toursUrl":"/voyosphere/tours/","plannerUrl":"/voyosphere/trip-planner/","destUrl":"/voyosphere/destinations/"};
 //# sourceURL=travelease-chatbot-js-js-extra
 </script>
 <script id="travelease-chatbot-js-js" src="/voyosphere/wp-content/themes/travelease/assets/js/chatbot.js?ver=1.0.0"></script>
